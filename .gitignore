@@ -1,0 +1,15 @@
+# Maven
+target/
+*.log
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Windows/macOS
+Thumbs.db
+.DS_Store   
